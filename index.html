@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    .social-link {
+      background-color: hsl(0, 0%, 20%);
+      /* Grey 700 */
+      color: hsl(0, 0%, 100%);
+      /* White */
+      display: block;
+      text-align: center;
+      padding: 12px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .social-link:hover {
+      background-color: hsl(75, 94%, 57%);
+      /* Green from style guide */
+      color: hsl(0, 0%, 12%);
+      /* Grey 800 */
+    }
+
+    .avatar-image {
+      display: inline-block;
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      margin-bottom: 16px;
+      border: 4px;
+      /* Creates a green frame */
+      overflow: hidden;
+      /* Ensures the image stays inside the rounded corners */
+      padding: 4px;
+      /* Optional: creates space between the image and the frame */
+      background-color: hsl(0, 0%, 20%);
+      /* Background for the padding gap */
+    }
+
+    .avatar-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 50%;
+      /* Rounds the actual image inside the frame */
+    }
+
+    .profile-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      /* Reduced gap since card has padding */
+    }
+
+    .profile-container h2 {
+      margin: 0;
+      margin-top: 8px;
+    }
+
+    .profile-container p {
+      margin: 0;
+      color: hsl(75, 94%, 57%);
+      /* Green color for the location text */
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .profile-container p:last-child {
+      color: #ccc;
+      /* Lighter color for the quote */
+      margin-top: 16px;
+      font-weight: 400;
+    }
+
+    .social-links {
+      width: 100%;
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card {
+      background-color: hsl(0, 0%, 12%);
+      /* Grey 800 */
+      border-radius: 16px;
+      padding: 40px;
+      width: 100%;
+      max-width: 320px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    body {
+      background-color: hsl(0, 0%, 8%);
+      color: hsl(0, 0%, 100%);
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 24px;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="card">
+    <div class="profile-container">
+      <a class="avatar-image">
+        <img src="./assets/images/avatar-jessica.jpeg" alt="avatar">
+      </a>
+      <h2>Jessica Randall</h2>
+      <p>London, United Kingdom</p>
+      <p>"Front-end developer and avid reader."</p>
+    </div>
+
+    <div class="social-links">
+      <a class="social-link" href="">GitHub</a>
+      <a class="social-link" href="">Frontend Mentor</a>
+      <a class="social-link" href="">LinkedIn</a>
+      <a class="social-link" href="">Twitter</a>
+      <a class="social-link" href="">Instagram</a>
+    </div>
+  </main>
+</body>
+
+</html>
